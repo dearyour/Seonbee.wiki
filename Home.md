@@ -30,3 +30,5 @@ Scope 변수의 영역 때문인데
 REHYDRATE가 실행되서 기존의 상태값이 새로고침에도 불구하고 사라지지 않고 보존된다. 
 
 ```
+
+![image](https://user-images.githubusercontent.com/52556956/168063210-9bbaf8a7-02cf-44a5-8f11-a0c08ed8d884.png)
