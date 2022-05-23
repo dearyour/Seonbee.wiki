@@ -73,6 +73,8 @@ REHYDRATE가 실행되서 기존의 상태값이 새로고침에도 불구하고
 # 호패 페이지
 ![image](https://user-images.githubusercontent.com/52556956/169859350-847f5229-ac59-487c-b06d-33502dc06c01.png)
 
+![image](https://user-images.githubusercontent.com/52556956/169860954-5b1689a5-3ae0-4d5e-8525-61c80efcf783.png)
+
 ![image](https://user-images.githubusercontent.com/52556956/169859577-2081c5b1-4c6a-49b6-876e-0b732178b0ad.png)
 
 ![image](https://user-images.githubusercontent.com/52556956/169859640-f37cde2f-e531-46db-a0e6-fd040d32b37d.png)
