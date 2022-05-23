@@ -55,8 +55,6 @@ REHYDRATE가 실행되서 기존의 상태값이 새로고침에도 불구하고
 
 ![image](https://user-images.githubusercontent.com/52556956/169858329-6d074722-bdca-4bc4-bd1b-d5b7b53d5269.png)
 
-![image](https://user-images.githubusercontent.com/52556956/169858356-89298117-7fba-4dce-961a-387463e4769e.png)
-
 ![image](https://user-images.githubusercontent.com/52556956/169858400-5896a19f-9a8b-434b-91e6-2bf91c6ea4ee.png)
 
 ![image](https://user-images.githubusercontent.com/52556956/169858788-b90e5eab-3f1b-4687-94e0-d1b13d698136.png)
