@@ -33,11 +33,9 @@ REHYDRATE가 실행되서 기존의 상태값이 새로고침에도 불구하고
 ```
 # 로그인 페이지
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/54d21cf5-ae34-40cf-90b7-b9a521ede38e/Untitled.png)
+![image](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/54d21cf5-ae34-40cf-90b7-b9a521ede38e/Untitled.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/54d21cf5-ae34-40cf-90b7-b9a521ede38e/Untitled.png)
-
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/4209b7d5-0dd8-408c-83b9-d9416c4d2df8/Untitled.png)
+![image](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/4209b7d5-0dd8-408c-83b9-d9416c4d2df8/Untitled.png)
 
 # 저잣거리 페이지
 
