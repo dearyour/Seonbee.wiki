@@ -46,7 +46,10 @@ REHYDRATE가 실행되서 기존의 상태값이 새로고침에도 불구하고
 
 ![image](https://user-images.githubusercontent.com/52556956/169857779-b1059f84-cc4c-4a4a-bdc1-805c12eeb22e.png)
 
+![image](https://user-images.githubusercontent.com/52556956/169862000-ca82f9f6-17fc-4200-9b58-6f46fa9f3bfc.png)
+
 # 챗봇 선물 추천 페이지
+
 ![image](https://user-images.githubusercontent.com/52556956/169857921-5c6af54f-d356-4f97-a79f-417d7cb8eee7.png)
 
 ![image](https://user-images.githubusercontent.com/52556956/169857980-2e3d51e6-2429-4570-9007-992fa65c5151.png)
