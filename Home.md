@@ -31,47 +31,67 @@ Scope 변수의 영역 때문인데
 REHYDRATE가 실행되서 기존의 상태값이 새로고침에도 불구하고 사라지지 않고 보존된다. 
 
 ```
+# 메인 페이지
+![image](https://user-images.githubusercontent.com/52556956/169857483-562253c2-202f-4178-af33-f0c4f7bbf355.png)
+
 # 로그인 페이지
+![image](https://user-images.githubusercontent.com/52556956/169857539-3505a779-633b-4be6-8551-9ee9301881f7.png)
 
-![image](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/54d21cf5-ae34-40cf-90b7-b9a521ede38e/Untitled.png)
+![image](https://user-images.githubusercontent.com/52556956/169857666-d3ce3f20-309d-4803-8258-cfa27461eb6d.png)
 
-![image](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/4209b7d5-0dd8-408c-83b9-d9416c4d2df8/Untitled.png)
 
 # 저잣거리 페이지
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/e25bb97c-74cb-4a69-a848-b3db0c90f63c/Untitled.png)
+![image](https://user-images.githubusercontent.com/52556956/169857712-4741744e-e888-4eeb-ba72-74a679e09f57.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/02914f90-be49-49df-8c08-57201a35f92c/Untitled.png)
+![image](https://user-images.githubusercontent.com/52556956/169857779-b1059f84-cc4c-4a4a-bdc1-805c12eeb22e.png)
 
-# 선물 추천 페이지
+# 챗봇 선물 추천 페이지
+![image](https://user-images.githubusercontent.com/52556956/169857921-5c6af54f-d356-4f97-a79f-417d7cb8eee7.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/87a6de31-1c07-4ca4-9c57-579a28fcff68/Untitled.png)
+![image](https://user-images.githubusercontent.com/52556956/169857980-2e3d51e6-2429-4570-9007-992fa65c5151.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/6c15a6d7-1c17-4bb1-9acc-233251ca2d41/Untitled.png)
+![image](https://user-images.githubusercontent.com/52556956/169858252-b9bca3b5-a307-47a5-b9ff-607202ff0368.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/38e80335-82d9-4751-880b-d4c6853a75a7/Untitled.png)
+![image](https://user-images.githubusercontent.com/52556956/169858329-6d074722-bdca-4bc4-bd1b-d5b7b53d5269.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/3eda068d-f484-4de1-9cb2-60f4872484af/Untitled.png)
+![image](https://user-images.githubusercontent.com/52556956/169858356-89298117-7fba-4dce-961a-387463e4769e.png)
+
+![image](https://user-images.githubusercontent.com/52556956/169858400-5896a19f-9a8b-434b-91e6-2bf91c6ea4ee.png)
+
+![image](https://user-images.githubusercontent.com/52556956/169858788-b90e5eab-3f1b-4687-94e0-d1b13d698136.png)
+
+![image](https://user-images.githubusercontent.com/52556956/169858476-10ae6a5d-2795-4404-ad6c-ed11f5ed95af.png)
+
 
 # 사랑방 페이지
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/1736a3ff-9628-495a-8198-962a5a8f8403/Untitled.png)
+![image](https://user-images.githubusercontent.com/52556956/169858972-5b68f70f-2d64-4ea9-88b7-a245c6368b2b.png)
+
+![image](https://user-images.githubusercontent.com/52556956/169859071-ee2f1679-ee93-4291-a54a-d21fd69a8be2.png)
+
+![image](https://user-images.githubusercontent.com/52556956/169859090-7a17383f-4a64-412b-b08b-c041e8ea69c9.png)
+
+![image](https://user-images.githubusercontent.com/52556956/169859106-45c31100-aeaa-48c4-867c-f5f0b5a8ce50.png)
 
 # 호패 페이지
+![image](https://user-images.githubusercontent.com/52556956/169859350-847f5229-ac59-487c-b06d-33502dc06c01.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/f0caa619-00a5-4ea0-a2ea-e1a0974fdb46/Untitled.png)
+![image](https://user-images.githubusercontent.com/52556956/169859598-3f0d5cdc-a843-4b03-8510-4444c560802a.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/9de3b320-b416-45e1-9358-c8bbe4472f75/Untitled.png)
+![image](https://user-images.githubusercontent.com/52556956/169859577-2081c5b1-4c6a-49b6-876e-0b732178b0ad.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/7258f869-c5da-43de-a5af-8a5fa9876437/Untitled.png)
+![image](https://user-images.githubusercontent.com/52556956/169859640-f37cde2f-e531-46db-a0e6-fd040d32b37d.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/47e7d3e5-0b7b-44f3-bf0b-6a5a01b76008/Untitled.png)
+![image](https://user-images.githubusercontent.com/52556956/169859669-a599565d-9dbc-4f57-95ec-f7615716b72e.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/751f4cab-676e-4ba2-ac7b-d511de65add9/Untitled.png)
+![image](https://user-images.githubusercontent.com/52556956/169859823-79695dc1-11bb-4360-b33f-d3bf98f013fd.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/80ce2244-c486-4096-a46f-dae1daea02ae/Untitled.png)
+![image](https://user-images.githubusercontent.com/52556956/169859708-af274713-2f44-4f30-8c57-a935976e8410.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/85521da2-39a7-4587-8946-6e05f0b83164/Untitled.png)
+![image](https://user-images.githubusercontent.com/52556956/169859865-b883da2a-67c1-4df2-8837-377011d19b37.png)
+
+![image](https://user-images.githubusercontent.com/52556956/169859894-1df433a8-55f7-413a-b73a-8bcbb0be2c84.png)
 
 ![image](https://user-images.githubusercontent.com/52556956/169732831-9f010f62-8c26-4291-9dd8-3548846dc6be.png)
 
