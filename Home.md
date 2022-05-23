@@ -39,6 +39,7 @@ REHYDRATE가 실행되서 기존의 상태값이 새로고침에도 불구하고
 
 ![image](https://user-images.githubusercontent.com/52556956/169857666-d3ce3f20-309d-4803-8258-cfa27461eb6d.png)
 
+![image](https://user-images.githubusercontent.com/52556956/169862165-e385a912-d49c-447f-b78b-96dd0288ba27.png)
 
 # 저잣거리 페이지
 
