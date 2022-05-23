@@ -96,6 +96,7 @@ REHYDRATE가 실행되서 기존의 상태값이 새로고침에도 불구하고
 ![image](https://user-images.githubusercontent.com/52556956/169732831-9f010f62-8c26-4291-9dd8-3548846dc6be.png)
 
 SEO가 아쉽다 시간이 날 때 상승시켜보자
+ondo때와 다른 점
 
 ![image](https://user-images.githubusercontent.com/52556956/169733650-766b1ce5-fe39-4817-a6a7-ca5d27ed8467.png)
 
